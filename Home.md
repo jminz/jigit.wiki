@@ -1,0 +1,1 @@
+https://bitbucket.org/dmitry_apanasevich/jira-jigit-plugin/wiki/Home
